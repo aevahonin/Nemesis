@@ -1,3 +1,19 @@
+# 0.1.10 (unreleased)
+
+Everything goes here after the Cargo version switches to `0.1.10`, until the `0.1.10` tag is published.
+
+Tag: `0.1.10`  
+Title: `0.1.10`
+Released: TODO
+
+
+### Added
+- Interface translations: the player now speaks eight languages — Russian, English, German, French, Spanish, Italian, Portuguese and Polish. The language is picked in Settings; lyrics and artist bios fetched from the web follow the interface language.
+- Glass islands: a separate "Glass" toggle in the "Translucent islands" settings. It turns on independently of the blur amount and replaces it: the background under the islands bends as if seen through thick glass. The higher the "Translucency amount", the more visible the glass. The blur amount row dims while glass is on.
+- Updates in the Flathub build now go through the Flatpak update portal itself: the app asks the system whether a new version exists and can install it right from the "About" card (click "A new version is available" — the portal downloads and installs the update, then the app asks to restart). Checking GitHub releases made no sense there, because the Flathub build does not have to match them one to one. Outside Flatpak everything works as before.
+- The Home page now appears fully dressed: sections and covers are in place from the very first frame, with no bare skeleton.
+
+
 # 0.1.9 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
@@ -29,10 +45,24 @@ Released: 2026-11-24
 - Clicking the heart or "+" on huge libraries is now instant.
 
 
+# 0.1.8 (release)
+
+Everything goes here after the Cargo version switches to `0.1.8`, until the tag is published.
+
+Tag: `0.1.8`  
+Title: `0.1.8`
+Released: 2026-11-09
+
+
+### Fixed
+- Linux: media keys and system media widgets (MPRIS) now register under the standard player name derived from the application ID.
+
 
 # 0.1.7 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
+
+Everything goes here after the Cargo version switches to `0.1.7`, until the `v0.1.7` tag is published.
 
 Tag: `v0.1.7`  
 Title: `0.1.7`
@@ -64,10 +94,17 @@ Title: `0.1.7`
 
 ---
 
-
 # 0.1.6 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
+
+<!--
+  Release builds ship with --features hide-pro: Pro surfaces are hidden
+  entirely, and the Telegram cloud is intentionally NOT described in
+  this section. The ready-to-paste TG section (RU+EN) waits in
+  docs/CHANGELOG_TG_DRAFT.md — add it to both languages on
+  monetization day, when packaging drops hide-pro.
+-->
 
 The `0.1.6` release, on top of the `0.1.5` release: the settings page is rebuilt around tidy cards, the equalizer looks cleaner, the window corners are noticeably smaller, and the Flatpak build regains its desktop integration — on top of a Windows window-restore fix.
 
@@ -101,7 +138,7 @@ Released: 2026-10-04
 
 
 ### Added
-- A "Sound processing" page: the faders button in the top island opens a graphic equalizer with seven presets — Flat, Bass, Vocal, Rock, Pop, Jazz, Classical — and a preamp (−12…+12 dB). Picking a preset is heard immediately, and the band markers reshape themselves to follow the curve.
+- A "Sound processing" page: the faders button in the top island opens a graphic equalizer (10 bands) with seven presets — Flat, Bass, Vocal, Rock, Pop, Jazz, Classical — and a preamp (−12…+12 dB). Picking a preset is heard immediately, and the band markers reshape themselves to follow the curve.
 - Microsoft Store (Windows): the app now also ships as an MSIX package for the Store. In a Store installation the in-app update check is hidden — keeping the app up to date is the Store's job, so the two never update over each other.
 - Flatpak builds are back: a `.flatpak` bundle is attached to the release on GitHub and installs with `flatpak install`.
 
@@ -134,7 +171,6 @@ Released: 2026-10-04
 
 
 ---
-
 
 # 0.1.4 (release)
 
@@ -172,6 +208,7 @@ Title: `0.1.4`
 
 
 ---
+
 # 0.1.3 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
@@ -211,14 +248,14 @@ Title: `0.1.3`
 
 ---
 
-# 0.1.2 (released)
+# 0.1.2-rc (release candidate)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
 
 Release candidate on top of `0.1.2-beta2`: Windows resize and wheel, stable animation loop, smarter covers, artist poster background, centered empty states.
 
-Tag: `v0.1.2`  
-Title: `0.1.2`
+Tag: `v0.1.2-rc`  
+Title: `0.1.2-rc`
 
 
 ### Added
@@ -249,6 +286,8 @@ Title: `0.1.2`
 # 0.1.2-beta2 (released)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
+
+Ветка `0.1.2-beta2` — развитие поверх `0.1.2-beta` (влитого в master). Пометки появятся при оформлении релиза — пока идёт рефактор и улучшение качества.
 
 Tag: `v0.1.2-beta2`  
 Title: `0.1.2-beta2`
@@ -287,6 +326,8 @@ Title: `0.1.2-beta2`
 # 0.1.2-beta (unreleased)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
+
+Сюда пишем всё после смены Cargo на `0.1.2-beta`, пока тег `v0.1.2-beta` не выложен. При оформлении релиза копировать английский блок в GitHub Release.
 
 Tag: `v0.1.2-beta`  
 Title: `0.1.2-beta`
