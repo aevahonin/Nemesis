@@ -75,7 +75,7 @@ A local music player. Native UI on [iced](https://iced.rs/), no embedded browser
 **Interface**
 
 - Full-screen visualization: spectrum with peak-hold caps, album cover, expand button, cursor auto-hide.
-- Translucent "islands" with a blurred background, frameless window, dark and light themes, Ru/En.
+- Translucent "islands" with a blurred background, frameless window, dark and light themes, 8 interface languages: Russian, English, German, French, Spanish, Italian, Portuguese and Polish.
 - Media keys without focus: MPRIS on Linux, SMTC on Windows.
 - Artist pages open on a large poster from the artist's folder.
 
