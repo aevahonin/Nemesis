@@ -20,19 +20,21 @@
 </div>
 
 <p align="center">
-  <img src="media/grid.gif" alt="Nemesis: сетка альбомов" />
+  <img src="media/albums.png" alt="Nemesis: сетка альбомов" />
 </p>
 
 <details>
 <summary>Ещё скриншоты</summary>
 
 <p align="center">
+  <img src="media/artists.png" width="49%" alt="Исполнители: карточки с мозаикой альбомов" />
+  <img src="media/home.png" width="49%" alt="Главная: продолжить слушать, часто слушаете, интересные факты" />
   <img src="media/1.png" width="49%" alt="Треки: колонки формата, битрейта, разрядности и частоты" />
-  <img src="media/4.png" width="49%" alt="Альбомы" />
-  <img src="media/2.png" width="49%" alt="Настройки" />
-  <img src="media/5.png" width="49%" alt="Визуализация: спектр" />
-  <img src="media/3.png" width="49%" alt="О приложении" />
-  <img src="media/6.png" width="49%" alt="Спектр на весь экран" />
+  <img src="media/visualizer.png" width="49%" alt="Спектр на весь экран" />
+</p>
+
+<p align="center">
+  <img src="media/mini-player.png" width="500" alt="Мини-плеер" />
 </p>
 
 </details>
