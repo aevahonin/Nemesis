@@ -7,8 +7,8 @@
 A local music player. Native UI on [iced](https://iced.rs/), no embedded browser.<br/>Beautiful, fast, hi-res PCM, no Electron. Windows & Linux.
 
 <p align="center">
-  <a href="https://github.com/aevahonin/Nemesis/releases/latest"><img src="https://img.shields.io/github/v/release/aevahonin/Nemesis" alt="Release" /></a>
-  <a href="https://flathub.org/apps/io.github.aevahonin.Nemesis"><img src="https://img.shields.io/flathub/v/io.github.aevahonin.Nemesis" alt="Flathub" /></a>
+  <a href="https://github.com/aevahonin/Nemesis/releases/latest"><img src="https://img.shields.io/badge/release-latest-blue" alt="Release" /></a>
+  <a href="https://flathub.org/apps/io.github.aevahonin.Nemesis"><img src="https://img.shields.io/badge/flathub-available-blue" alt="Flathub" /></a>
   <a href="https://rust-lang.org"><img src="https://img.shields.io/badge/built%20with-Rust-orange?logo=rust" alt="Rust" /></a>
   <a href="#linux-and-windows"><img src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows-blue" alt="Platform" /></a>
 </p>
