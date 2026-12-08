@@ -20,16 +20,23 @@ A local music player. Native UI on [iced](https://iced.rs/), no embedded browser
 </div>
 
 <p align="center">
-  <img src="media/albums.png" alt="Nemesis: album grid" />
+  <picture>
+    <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/demo.avif" />
+    <img src="media/albums.png" alt="Nemesis demo: album library, settings and the artist page" />
+  </picture>
 </p>
 
 <details>
 <summary>More screenshots</summary>
 
 <p align="center">
+  <img src="media/albums.png" width="49%" alt="Albums: the grid with a card under the cursor" />
   <img src="media/artists.png" width="49%" alt="Artists: cards with album mosaics" />
   <img src="media/home.png" width="49%" alt="Home: continue listening, most played, fun facts" />
   <img src="media/1.png" width="49%" alt="Tracks: format, bitrate, bit depth and sample rate columns" />
+</p>
+
+<p align="center">
   <img src="media/visualizer.png" width="49%" alt="Full-screen spectrum" />
 </p>
 

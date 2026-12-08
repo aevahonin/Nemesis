@@ -20,16 +20,23 @@
 </div>
 
 <p align="center">
-  <img src="media/albums.png" alt="Nemesis: сетка альбомов" />
+  <picture>
+    <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/demo.avif" />
+    <img src="media/albums.png" alt="Nemesis: демо — библиотека альбомов, настройки и страница исполнителя" />
+  </picture>
 </p>
 
 <details>
 <summary>Ещё скриншоты</summary>
 
 <p align="center">
+  <img src="media/albums.png" width="49%" alt="Альбомы: сетка, карточка под курсором" />
   <img src="media/artists.png" width="49%" alt="Исполнители: карточки с мозаикой альбомов" />
   <img src="media/home.png" width="49%" alt="Главная: продолжить слушать, часто слушаете, интересные факты" />
   <img src="media/1.png" width="49%" alt="Треки: колонки формата, битрейта, разрядности и частоты" />
+</p>
+
+<p align="center">
   <img src="media/visualizer.png" width="49%" alt="Спектр на весь экран" />
 </p>
 
