@@ -4,16 +4,17 @@
 
 # Nemesis
 
-Локальный музыкальный плеер. Нативный интерфейс на [iced](https://iced.rs/), без встроенного браузера.<br/>Красивый, быстрый, hi-res PCM, без Electron. Windows и Linux.
+Локальный музыкальный плеер. Нативный интерфейс на [iced](https://iced.rs/), без встроенного браузера.<br/>Красивый, быстрый, hi-res PCM, без Electron. Windows и Linux.<br/>Теперь есть мобильная версия: **[Adrasteia](https://github.com/aevahonin/Adrasteia)** для Android (превью-альфа).
 
 <p align="center">
   <a href="https://github.com/aevahonin/Nemesis/releases/latest"><img src="https://img.shields.io/badge/release-latest-blue" alt="Release" /></a>
   <a href="https://flathub.org/apps/io.github.aevahonin.Nemesis"><img src="https://img.shields.io/badge/flathub-available-blue" alt="Flathub" /></a>
   <a href="https://rust-lang.org"><img src="https://img.shields.io/badge/built%20with-Rust-orange?logo=rust" alt="Rust" /></a>
   <a href="#linux-и-windows"><img src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows-blue" alt="Platform" /></a>
+  <a href="https://github.com/aevahonin/Adrasteia"><img src="https://img.shields.io/badge/android-Adrasteia-blue" alt="Android" /></a>
 </p>
 
-[Что умеет](#что-умеет) · [Установка](#установка) · [Список изменений](CHANGELOG_ru.md) · [Issues](https://github.com/aevahonin/Nemesis/issues)
+[Что умеет](#что-умеет) · [Сводная таблица](#сводная-таблица) · [Установка](#установка) · [Список изменений](CHANGELOG_ru.md) · [Issues](https://github.com/aevahonin/Nemesis/issues)
 
 [English](README.md) · **Русский**
 
@@ -48,27 +49,38 @@
 
 ---
 
+## Android
+
+У Немезиды появилась мобильная версия: **[Adrasteia](https://github.com/aevahonin/Adrasteia)** для Android. Это отдельное приложение на том же ядре, поэтому оба плеера читают одну и ту же папку с музыкой одинаково: теги, обложки, CUE-рипы, плейлисты.
+
+Adrasteia — **превью-альфа**. Что в ней уже работает, а что ещё в разработке — в [таблице ниже](#сводная-таблица).
+
+<img src="media/cover.png" alt="Nemesis на компьютере рядом с Adrasteia на телефоне" />
+
+---
+
 ## Что умеет
 
 **Библиотека и воспроизведение**
 
-- Библиотека на диске: mp3, flac, wav, ogg/Vorbis, opus, m4a/aac, alac, CUE-листы, обложки.
+- Библиотека на диске: mp3, flac, wav, ogg/Vorbis, opus, m4a/aac, alac, wv (WavPack), ape, aiff/aifc, CUE-листы, обложки.
 - Страница «Главная»: ряды «Продолжить» и «Часто слушаете», строка статистики и кубик «Случайный альбом».
 - Очередь, альбомы, исполнители, треки, папки, плейлисты; shuffle, repeat, кроссфейд, gapless, перемотка, избранное.
 - Поиск по названию, исполнителю и альбому: регистр не важен (в том числе в кириллице), лишние пробелы схлопываются, «ё» и «е» считаются одной буквой. Enter играет выдачу начиная с первого результата.
-- Плейлисты: создание, добавление треков, сохранение очереди как плейлиста, импорт `m3u8` / `m3u` / `pls` (старые m3u в CP1251 тоже читаются).
+- Плейлисты: создание, переименование, удаление, добавление треков, сохранение очереди как плейлиста, импорт `m3u8` / `m3u` / `pls` (старые m3u в CP1251 тоже читаются), экспорт в `m3u8`.
 - Мини-плеер: большое окно складывается в компактный бар, который тянется из любого места.
 
 **Звук**
 
 - **Нативный формат:** приложение выводит родные частоту и разрядность файла и само не ресемплирует. PipeWire или общий WASAPI могут ресемплировать ниже по цепочке. Плеер показывает реальные разрядность и частоту.
 - **Нормализация:** теги ReplayGain с целевой громкостью (−24…−12 LUFS, по умолчанию −18) и переключателем защиты от клиппинга.
-- Графический эквалайзер с семью пресетами и преампом (−12…+12 дБ).
+- Графический эквалайзер: пять полос, семь пресетов и преамп (−12…+12 дБ).
 - Кроссфейд в обоих режимах вывода, включая нативный формат; бесшовные стыки без щелчков.
 
 **Тексты и исполнители**
 
 - Тексты из локальных `.lrc` и тегов: текущая строка над плеером, полный текст с метками куплетов на странице «Сейчас играет».
+- Поиск текста в сети (LRCLIB) по кнопке; найденный текст можно сохранить рядом с треком.
 - Страница «Сейчас играет»: обложка и волна трека — клик или перетаскивание по волне перематывают.
 - С тумблером «Инфо об исполнителе из сети»: биографии из Википедии, «Интересные факты» и «В этот день в мире музыки» на «Главной».
 
@@ -79,9 +91,73 @@
 - Медиа-клавиши без фокуса: MPRIS на Linux, SMTC на Windows.
 - Страницы исполнителей открываются на большом постере из папки исполнителя.
 
-Пока нет в этом релизе: эксклюзивный режим, DSD, PEQ.
+Всё остальное, что в пути, — в следующем разделе.
 
 Данные: Linux `~/.nemesis/`, Windows `%USERPROFILE%\.nemesis\` (библиотека, кэш обложек, окно, настройки).
+
+---
+
+## Сводная таблица
+
+Что уже работает, а что в планах — по всей семье: Немезида на Linux и Windows, Adrasteia на Android. «В разработке» — фича делается и появится в одном из будущих релизов.
+
+| Функция | Linux | Windows | Android |
+|---|---|---|---|
+| **Библиотека** | | | |
+| Сканирование папок и ручной рескан | да | да | да |
+| MP3, FLAC, WAV, OGG Vorbis, Opus, M4A/AAC | да | да | да |
+| ALAC (Apple Lossless) | да | да | в разработке |
+| WavPack (.wv), APE, AIFF/AIFC | да | да | в разработке |
+| CUE-листы: один образ — много треков | да | да | да |
+| Теги и обложки (встроенные и из папки) | да | да | да |
+| Главная страница со статистикой прослушивания | да | да | да |
+| Случайный альбом | да | да | да |
+| Поиск | название, исполнитель, альбом | название, исполнитель, альбом | треки, альбомы, исполнители, списки |
+| Очередь: перемешать, повтор, убирать треки | да | да | да |
+| Позиция воспроизведения возвращается после перезапуска | да | да | да |
+| Избранное | да | да | да |
+| Плейлисты: создать, переименовать, удалить, добавить треки | да | да | да |
+| Сохранить очередь как плейлист | да | да | да |
+| Импорт m3u, m3u8, pls | да | да | в разработке |
+| Экспорт плейлистов (m3u8) | да | да | в разработке |
+| Раздел «Папки» | да | да | в разработке |
+| Страницы исполнителей | да | да | да |
+| Карточки исполнителей и обложки плейлистов — мозаика альбомов | да | да | в разработке |
+| **Звук** | | | |
+| Бесшовные переходы | да | да | в разработке |
+| Кроссфейд | да | да | в разработке |
+| Нормализация ReplayGain | да | да | да |
+| Цель громкости и защита от клиппинга | да | да | в разработке |
+| Измерение громкости для файлов без тегов (EBU R128) | в разработке | в разработке | в разработке |
+| Эквалайзер | 5 полос, 7 пресетов, преамп | 5 полос, 7 пресетов, преамп | 10 полос, преамп |
+| Пресеты эквалайзера | да | да | в разработке |
+| Параметрический эквалайзер, свои кривые | в разработке | в разработке | в разработке |
+| Нативный формат вывода (приложение не ресемплирует) | да | да | в разработке |
+| Эксклюзивный вывод: устройство занимается целиком | в разработке | в разработке | в разработке |
+| Фильтр спада (срез верхних частот) | в разработке | в разработке | в разработке |
+| DSD (DSF, DFF) | в разработке | в разработке | в разработке |
+| **Тексты и исполнители** | | | |
+| Тексты из .lrc-файлов и тегов | да | да | в разработке |
+| Поиск текстов в сети (LRCLIB) | да | да | в разработке |
+| Автоматическая загрузка текстов | в разработке | в разработке | в разработке |
+| Перемотка по волне трека | да | да | в разработке |
+| Биографии исполнителей (Википедия), интересные факты, «в этот день в музыке» | да | да | в разработке |
+| Обложки и постеры исполнителей из сети | в разработке | в разработке | в разработке |
+| Визуализация: спектр с обложкой альбома | да | да | в разработке |
+| Виды визуализации: сфера, искры, круг, эхо | в разработке | в разработке | в разработке |
+| Спектр по каналам | в разработке | в разработке | в разработке |
+| **Интерфейс** | | | |
+| Мини-плеер | да | да | да |
+| Медиаклавиши, гарнитура, экран блокировки | MPRIS | SMTC | MediaSession |
+| Уведомления о смене трека | да | в разработке | да |
+| Тёмная и светлая темы | да | да | да |
+| Прозрачные островки с размытием фона | да | да | да |
+| Стекло на островках | да | да | в разработке |
+| Языки интерфейса | 8 языков | 8 языков | русский |
+| Стили значков | в разработке | в разработке | — |
+| **Больше, чем одно устройство** | | | |
+| Фонотека в вашем Telegram | в разработке | в разработке | в разработке |
+| Синхронизация и пульт между устройствами | в разработке | в разработке | в разработке |
 
 ---
 
@@ -151,6 +227,10 @@ sudo pacman -U nemesis-*-arch-x86_64.pkg.tar.zst
 
 **Portable:** распакуйте `nemesis-*-windows-x86_64-portable.zip` и запустите `nemesis.exe`. Дополнительных DLL не нужно. В меню «Пуск» сам не добавляется.
 
+### Android
+
+Приложение для Android — [Adrasteia](https://github.com/aevahonin/Adrasteia): APK лежат на [странице её релизов](https://github.com/aevahonin/Adrasteia/releases/latest).
+
 ---
 
 ## Матрица поддержки
@@ -176,13 +256,13 @@ sudo pacman -U nemesis-*-arch-x86_64.pkg.tar.zst
 
 ## Стек
 
-[Rust](https://rust-lang.org), [iced](https://github.com/iced-rs/iced) 0.14, [wgpu](https://github.com/gfx-rs/wgpu), [rodio](https://github.com/rustaudio/rodio), [cpal](https://github.com/RustAudio/cpal), [Symphonia](https://github.com/pdeljanov/symphonia) (flac / alac / mp4 / mp3 / ogg / wav), [libopus](https://github.com/xiph/opus) через audiopus, [Lofty](https://github.com/Serial-ATA/lofty-rs), [rusqlite](https://github.com/rusqlite/rusqlite) (SQLite вшит), [rfd](https://github.com/PolyMeilex/rfd) (диалоги файлов/папок), [souvlaki](https://github.com/sinono3/souvlaki) (медиа-клавиши). Звук: [ALSA](https://github.com/alsa-project/alsa-lib) → [PipeWire](https://github.com/PipeWire/pipewire)/[Pulse](https://github.com/pulseaudio/pulseaudio) на Linux, [WASAPI](https://learn.microsoft.com/en-us/windows/win32/coreaudio/wasapi) на Windows.
+[Rust](https://rust-lang.org), [iced](https://github.com/iced-rs/iced) 0.14, [wgpu](https://github.com/gfx-rs/wgpu), [rodio](https://github.com/rustaudio/rodio), [cpal](https://github.com/RustAudio/cpal), [Symphonia](https://github.com/pdeljanov/symphonia) (flac / alac / mp4 / mp3 / ogg / wav / aiff), [libopus](https://github.com/xiph/opus) через audiopus, [WavPack](https://github.com/dbry/WavPack) через wavicle, [Monkey's Audio](https://www.monkeysaudio.com/) через ape-decoder, [Lofty](https://github.com/Serial-ATA/lofty-rs), [rusqlite](https://github.com/rusqlite/rusqlite) (SQLite вшит), [rfd](https://github.com/PolyMeilex/rfd) (диалоги файлов/папок), [souvlaki](https://github.com/sinono3/souvlaki) (медиа-клавиши). Звук: [ALSA](https://github.com/alsa-project/alsa-lib) → [PipeWire](https://github.com/PipeWire/pipewire)/[Pulse](https://github.com/pulseaudio/pulseaudio) на Linux, [WASAPI](https://learn.microsoft.com/en-us/windows/win32/coreaudio/wasapi) на Windows.
 
 ---
 
 ## Обратная связь
 
-[Issues](https://github.com/aevahonin/Nemesis/issues) этого репозитория.
+[Issues](https://github.com/aevahonin/Nemesis/issues) этого репозитория. Для приложения на Android — [трекер Adrasteia](https://github.com/aevahonin/Adrasteia/issues).
 
 Пожалуйста, укажите:
 

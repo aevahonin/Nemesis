@@ -1,3 +1,29 @@
+# 0.1.11 (release)
+
+> Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
+
+Three new formats, a handful of fixes under the hood — and a mobile sibling: Adrasteia for Android goes out as a preview alpha under the same version number.
+
+Tag: `0.1.11`  
+Title: `0.1.11`
+Released: 2026-12-24
+
+
+### Added
+- Formats: AIFF and AIFC, WavPack (`.wv`) and APE (Monkey's Audio) are scanned into the library and played. WavPack: hybrid files and DSD inside WavPack are not supported. APE: files made by Monkey's Audio older than 3.99 are not supported (a different entropy coding).
+- Mobile version: Adrasteia for Android — a preview alpha, released together with this version on the same engine. What it can do today and what is still in development is listed in the [feature status table](README.md#feature-status); the app itself lives in [its own repository](https://github.com/aevahonin/Adrasteia).
+- Feature status table in the README: what works today on Linux, Windows and Android, and what is in development.
+
+### Fixed
+- "Now Playing": the waveform could stay flat at zero when the track's data arrived after the page had opened, or when the track changed on the open page.
+- The waveform is now prepared in the background from the moment a track starts, so it is ready — or nearly — when you open "Now Playing". Before, opening the page started the analysis itself, and on long hi-res files the wave appeared very slowly (a 33-minute 192 kHz mix took about half a minute). The result is cached on disk, so the next plays are instant.
+- Artist page: opened as a spread from the artist's card, it now closes with the same cascade even after you scrolled it — before, scrolling turned the closing into a plain fade. Covers that came into view while the page was open now join the flight back.
+- Artist page: closing always folds back into the card, whatever happened while it was open — the window was resized, the library rescanned, an album opened in between. Before, any of these replaced the animation with a fade, and a card that had changed its place got the wrong target.
+- The first switch to the mini player no longer stutters: the graphics stack is no longer rebuilt when the window is swapped.
+- If the graphics driver fails to present a frame, the app now recovers calmly instead of spinning in a loop that flooded the log with thousands of errors per second and froze the window.
+- With the equalizer on, a file with a broken header (a sample rate of 22 Hz or less) could crash the audio thread. It no longer does.
+
+
 # 0.1.10 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
@@ -148,14 +174,6 @@ Title: `0.1.7`
 # 0.1.6 (release)
 
 > Русская версия: [CHANGELOG_ru.md](CHANGELOG_ru.md)
-
-<!--
-  Release builds ship with --features hide-pro: Pro surfaces are hidden
-  entirely, and the Telegram cloud is intentionally NOT described in
-  this section. The ready-to-paste TG section (RU+EN) waits in
-  docs/CHANGELOG_TG_DRAFT.md — add it to both languages on
-  monetization day, when packaging drops hide-pro.
--->
 
 The `0.1.6` release, on top of the `0.1.5` release: the settings page is rebuilt around tidy cards, the equalizer looks cleaner, the window corners are noticeably smaller, and the Flatpak build regains its desktop integration — on top of a Windows window-restore fix.
 

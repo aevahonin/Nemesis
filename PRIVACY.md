@@ -1,7 +1,7 @@
 # Политика конфиденциальности Nemesis / Nemesis Privacy Policy
 
-Действует с 04.10.2026, обновлено 01.12.2026 /
-Effective date: October 4, 2026, updated December 1, 2026
+Действует с 04.10.2026, обновлено 24.12.2026 /
+Effective date: October 4, 2026, updated December 24, 2026
 
 ## Русский
 
@@ -12,7 +12,7 @@ Nemesis — локальный музыкальный плеер. Мы не со
 и не передаются третьим лицам.
 
 **Локальные данные.** Библиотека, настройки, обложки, волновые формы, кэш
-текстов песен и лицензия хранятся только на вашем компьютере: в папке
+текстов песен хранятся только на вашем компьютере: в папке
 `~/.nemesis` (на Windows — `%USERPROFILE%\.nemesis`). Эти данные не покидают
 устройство. Удаление приложения данные не затрагивает.
 
@@ -49,7 +49,7 @@ no ads; no crash reports uploaded to servers; no selling or sharing of
 data with third parties.
 
 **Local data.** Your library, settings, cover art, waveforms, lyrics cache
-and license are stored only on your computer: in the `~/.nemesis` folder
+are stored only on your computer: in the `~/.nemesis` folder
 (`%USERPROFILE%\.nemesis` on Windows). This data never leaves your device.
 Uninstalling the app does not delete it.
 
